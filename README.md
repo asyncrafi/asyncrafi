@@ -1,6 +1,6 @@
-# Hi, I'm Md Shamsuzzaman (Rafi) 👋
+# Hi, I'm Md Shamsuzzaman (Rafi)
 
-**Software Engineer** specializing in scalable backend architectures, REST/GraphQL APIs, asynchronous pipelines, and AI-powered mobile app backends — currently building at **Kodevio Limited**.
+I'm a backend-focused software engineer at **Kodevio Limited**. I mostly work with Python, Django, PostgreSQL, and Docker to build APIs, background jobs, and AI features for web and mobile apps.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-asyncrafi.github.io-000000?style=for-the-badge&logo=googlechrome&logoColor=white)](https://asyncrafi.github.io/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-asyncrafi-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/asyncrafi/)
@@ -9,36 +9,42 @@
 
 ---
 
-### 🚀 Shipped Mobile Apps
+### Apps I've Worked On
 
-| App | Platform | Overview |
+Here are a few live apps on the App Store and Google Play where I built and supported the backend:
+
+| App | Platform | What it does |
 |---|---|---|
-| [**ChatterBee**](https://apps.apple.com/us/app/chatterbee/id6761066125) | iOS & Android | AAC communication & voice-output app with linked caregiver accounts and real-time notifications |
-| [**HRlynx**](https://apps.apple.com/us/app/hrlynx/id6752120098) | iOS & Android | AI-powered HR hub with QuickScan™ news summaries, job discovery, resume tailoring & AI HR personas |
-| [**Preachly**](https://apps.apple.com/au/app/preachly/id6753197639) | iOS | Faith-based Q&A and Scripture exploration app with personalized depth, streaks & weekly check-ins |
-| [**Rince**](https://play.google.com/store/apps/details?id=com.tawfiq.rince&hl=en) | Android | On-demand mobile car wash marketplace connecting customers and service providers |
-| [**Valorrea Faith**](https://apps.apple.com/us/app/valorrea-faith/id6841295642) | iOS | Daily devotional and spiritual growth app with prayers, reflections & faith streaks |
+| [**ChatterBee**](https://apps.apple.com/us/app/chatterbee/id6761066125) | iOS & Android | Helps non-speaking users communicate with symbols and voice while keeping parents and caregivers synced in real time |
+| [**HRlynx**](https://apps.apple.com/us/app/hrlynx/id6752120098) | iOS & Android | Daily HR news summaries, job matching, resume tips, and AI assistants tailored for HR teams |
+| [**Preachly**](https://apps.apple.com/au/app/preachly/id6753197639) | iOS | Lets people ask faith and Scripture questions with personalized answers, saved notes, and streaks |
+| [**Rince**](https://play.google.com/store/apps/details?id=com.tawfiq.rince&hl=en) | Android | On-demand car wash booking app connecting drivers with nearby service providers |
+| [**Valorrea Faith**](https://apps.apple.com/us/app/valorrea-faith/id6841295642) | iOS | Simple daily prayers, reflections, and habit streaks |
 
 ---
 
-### 💼 Experience
+### Experience
 
-- **Software Engineer** @ **Kodevio Limited** *(Present)* — Scalable backend systems with Python, Django, DRF, PostgreSQL & third-party API integrations
-- **Back End Developer** @ **Betopia Limited** *(2025)* — Production AI backends for iOS & Android apps using Celery, Redis, OpenAI API & Docker
-- **Back End Developer** @ **Opteq** *(2024)* — Multi-tenant AI content automation platforms & LLM inference pipelines
-- **Back End Developer Intern** @ **Devxhub** *(2023)* — Healthcare clinic GraphQL/REST APIs, automated billing & JWT authentication
-
----
-
-### 🛠️ Tech Stack
-
-- **Backend:** Python · Django · Django REST Framework · FastAPI · Flask · Celery
-- **Databases:** PostgreSQL · SQLite · Redis
-- **DevOps & Infra:** Docker · Linux · Nginx · GitHub Actions
-- **Frontend:** HTML · CSS · JavaScript · Tailwind CSS · Bootstrap · HTMX
-- **Mobile:** Flutter · Dart · Android · iOS
-- **Cloud & Platforms:** AWS · Azure · DigitalOcean · Vercel · Railway · Supabase · Hostinger
+- **Software Engineer · Kodevio Limited** *(Present)*  
+  Building backend services, database schemas, and third-party API integrations with Python, Django, DRF, and PostgreSQL.
+- **Back End Developer · Betopia Limited** *(2025)*  
+  Built production backends for iOS and Android AI apps using Celery, Redis, OpenAI API, and Docker.
+- **Back End Developer · Opteq** *(2024)*  
+  Worked on multi-tenant content automation tools and LLM task pipelines.
+- **Back End Developer Intern · Devxhub** *(2023)*  
+  Built GraphQL and REST APIs, billing automation, and JWT auth for a healthcare clinic platform.
 
 ---
 
-📍 Dhaka, Bangladesh · 🌐 Explore full portfolio at **[asyncrafi.github.io](https://asyncrafi.github.io/)**
+### Tools & Technologies
+
+- **Backend:** Python, Django, Django REST Framework, FastAPI, Flask, Celery
+- **Databases:** PostgreSQL, SQLite, Redis
+- **DevOps:** Docker, Linux, Nginx, GitHub Actions
+- **Frontend:** HTML, CSS, JavaScript, Tailwind CSS, Bootstrap, HTMX
+- **Mobile:** Flutter, Dart, Android, iOS
+- **Cloud & Hosting:** AWS, Azure, DigitalOcean, Vercel, Railway, Supabase, Hostinger
+
+---
+
+Based in Dhaka, Bangladesh. Always happy to chat about backend engineering, mobile app APIs, or interesting projects — check out **[asyncrafi.github.io](https://asyncrafi.github.io/)**.
