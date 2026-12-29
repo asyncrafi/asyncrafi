@@ -11,7 +11,7 @@ I'm a backend-focused software engineer who builds APIs, web apps, mobile app ba
 
 ### Apps I've Worked On
 
-Here are a few live apps on the App Store and Google Play where I built and supported the backend:
+Here are a few live mobile and web apps where I built and supported the backend:
 
 | App | Platform | What it does |
 |---|---|---|
@@ -20,6 +20,7 @@ Here are a few live apps on the App Store and Google Play where I built and supp
 | [**Preachly**](https://apps.apple.com/au/app/preachly/id6753197639) | iOS | Lets people ask faith and Scripture questions with personalized answers, saved notes, and streaks |
 | [**Rince**](https://play.google.com/store/apps/details?id=com.tawfiq.rince&hl=en) | Android | On-demand car wash booking app connecting drivers with nearby service providers |
 | [**Valorrea Faith**](https://apps.apple.com/us/app/valorrea-faith/id6841295642) | iOS | Simple daily prayers, reflections, and habit streaks |
+| [**ArchDune**](https://archdune.com/) | Web | Architecture community platform featuring curated student and professional projects, design competitions, courses, and publications |
 
 ---
 
