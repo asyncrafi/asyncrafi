@@ -45,4 +45,4 @@ Here are a few live apps on the App Store and Google Play where I built and supp
 
 ---
 
-Based in Dhaka, Bangladesh. Always happy to chat about backend engineering, mobile app APIs, or interesting projects — check out **[asyncrafi.github.io](https://asyncrafi.github.io/)**.
+Based in Dhaka, Bangladesh. Always happy to chat about backend engineering, mobile app APIs, or interesting projects - check out **[asyncrafi.github.io](https://asyncrafi.github.io/)**.
