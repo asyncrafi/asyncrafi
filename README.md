@@ -1,6 +1,6 @@
 # Hi, I'm Md Shamsuzzaman (Rafi)
 
-I'm a backend-focused software engineer at **Kodevio Limited**. I mostly work with Python, Django, PostgreSQL, and Docker to build APIs, background jobs, and AI features for web and mobile apps.
+I'm a backend-focused software engineer who builds APIs, web apps, mobile app backends, and AI features with Python, Django, PostgreSQL, and Docker.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-asyncrafi.github.io-000000?style=for-the-badge&logo=googlechrome&logoColor=white)](https://asyncrafi.github.io/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-asyncrafi-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/asyncrafi/)
