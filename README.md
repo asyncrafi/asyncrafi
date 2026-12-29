@@ -29,8 +29,6 @@ Here are a few live apps on the App Store and Google Play where I built and supp
   Building backend services, database schemas, and third-party API integrations with Python, Django, DRF, and PostgreSQL.
 - **Back End Developer · Betopia Limited** *(2025)*  
   Built production backends for iOS and Android AI apps using Celery, Redis, OpenAI API, and Docker.
-- **Back End Developer · Opteq** *(2024)*  
-  Worked on multi-tenant content automation tools and LLM task pipelines.
 - **Back End Developer Intern · Devxhub** *(2023)*  
   Built GraphQL and REST APIs, billing automation, and JWT auth for a healthcare clinic platform.
 
